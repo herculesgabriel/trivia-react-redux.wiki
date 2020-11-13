@@ -10,3 +10,25 @@
 
 ## ObjetoVerbo - Funções, Actions, Componentes.
 
+## Estrutura de Pastas:
+
+* Src
+  * Pages
+  * Components
+    * ComponentName
+      * index.jsx
+      * style.js
+  * routes.jsx
+  * index.js
+  * App.js
+  * Services
+    * API
+      * lib-name.js
+  * Redux
+    * actions
+      * action-lorem.js
+    * store
+      * index
+    * reducers
+      * index
+      * reducer-lorem.js
