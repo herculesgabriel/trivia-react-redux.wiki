@@ -1,4 +1,4 @@
-Requisições, Páginas, Rotas, Componentes, Lib, EstadoGlobal, localStorage
+Requisições, Páginas, Rotas, Componentes, Lib, EstadoGlobal, localStorage.
 
 Página (manipular a view);
 Componentes (Lógica de construção, Manipulação da view);
