@@ -8,7 +8,7 @@
 * localStorage (predefinido);
 * Requisições (Gravatar, Trivia); - Padrão Estrutural
 
-## ObjetoVerbo - Funções, Actions, Componentes.
+## verboObjeto - Funções, Actions, Componentes.
 
 ## Estrutura de Pastas:
 
