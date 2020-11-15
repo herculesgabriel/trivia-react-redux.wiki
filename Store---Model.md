@@ -2,7 +2,7 @@ Modelo sujeito a alterações
 
 ```
 {
-  User: {
+  User*: {
     token:string,
     avatar: string,
   },
@@ -14,3 +14,5 @@ Modelo sujeito a alterações
   },
 }
 ```
+
+* reducers
