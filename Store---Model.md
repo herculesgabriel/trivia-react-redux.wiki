@@ -8,7 +8,7 @@ Modelo sujeito a alterações
   },
 
   Session*: {
-    placar: number
+    score: number
     config: object,
     questions: Array[Object],
     answers: Array [Object]
