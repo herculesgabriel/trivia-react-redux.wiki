@@ -1,3 +1,6 @@
+Modelo sujeito a alterações
+
+```
 {
   User: {
     token:string,
@@ -10,3 +13,4 @@
   answers: Array [Object]
   },
 }
+```
