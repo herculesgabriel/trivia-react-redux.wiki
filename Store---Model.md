@@ -4,7 +4,7 @@ Modelo sujeito a alterações
 {
   User*: {
     token: string,
-    avatar: string,
+    avatar: string
   },
 
   Session*: {
